@@ -53,3 +53,9 @@ sHat - sHatMat
 
 # 7 
 # both have some differences so i presume th code is wrong somewhere 
+
+
+fit <- lm(y ~ x1 + x2 + x3, data = df)
+
+coef(fit)
+sigma(fit)
